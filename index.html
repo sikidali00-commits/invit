@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#260510" />
+    <meta
+      name="description"
+      content="A quiet, personal note, made with sincerity."
+    />
+    <title>A Little Something for You</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="invitation" id="invitation">
+      <div class="ambient-light" aria-hidden="true"></div>
+      <div class="grain" aria-hidden="true"></div>
+      <div class="particles" id="particles" aria-hidden="true"></div>
+
+      <header class="masthead">
+        <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+        <span class="masthead-rule" aria-hidden="true"></span>
+      </header>
+
+      <section class="invitation-scene" aria-label="A sealed invitation">
+        <div class="envelope-stage" id="envelope-stage">
+          <article class="letter" id="letter" aria-label="A personal note">
+            <div class="letter-inner">
+              <span class="letter-ornament" aria-hidden="true">✳</span>
+              <p class="letter-copy" id="letter-copy" aria-label="I wanted to create a little space where I could share a few things with you. Nothing complicated, just something made with sincerity."></p>
+              <button class="continue-button" id="continue-button" type="button">
+                <span>CONTINUE</span>
+                <span class="continue-arrow" aria-hidden="true">↗</span>
+              </button>
+            </div>
+          </article>
+
+          <button
+            class="envelope"
+            id="envelope"
+            type="button"
+            aria-label="Open the envelope"
+            aria-expanded="false"
+            aria-controls="letter"
+          >
+            <span class="envelope-back" aria-hidden="true"></span>
+            <span class="envelope-side envelope-side-left" aria-hidden="true"></span>
+            <span class="envelope-side envelope-side-right" aria-hidden="true"></span>
+            <span class="envelope-pocket" aria-hidden="true"></span>
+            <span class="envelope-flap" aria-hidden="true"></span>
+            <span class="wax-seal" aria-hidden="true">
+              <span class="seal-initial">✳</span>
+            </span>
+            <span class="envelope-highlight" aria-hidden="true"></span>
+          </button>
+        </div>
+        <p class="open-prompt" id="open-prompt">OPEN WHEN YOU'RE READY</p>
+      </section>
+
+      <footer class="colophon" aria-hidden="true">
+        <span>A NOTE, JUST FOR YOU</span>
+        <span class="colophon-dot"></span>
+        <span>TAKE YOUR TIME</span>
+      </footer>
+      <p class="sr-only" id="interaction-status" aria-live="polite"></p>
+    </main>
+
+    <section class="chapter-two" id="chapter-two" aria-labelledby="chapter-title" hidden>
+      <div class="chapter-two-light" aria-hidden="true"></div>
+      <div class="chapter-two-grain" aria-hidden="true"></div>
+
+      <header class="chapter-two-header">
+        <p class="chapter-kicker">A QUIET MOMENT</p>
+        <h1 id="chapter-title" tabindex="-1">A Few Things I Never Said</h1>
+        <p class="chapter-subtitle">Sometimes, the simplest words are the hardest to say.</p>
+        <span class="chapter-rule" aria-hidden="true"></span>
+      </header>
+
+      <div class="thought-cards" aria-label="Three things left unsaid">
+        <article class="thought-card">
+          <button class="thought-card-toggle" type="button" aria-expanded="false" aria-controls="thought-message-remember">
+            <span class="thought-card-number" aria-hidden="true">I</span>
+            <span class="thought-card-title" role="heading" aria-level="2">I Remember</span>
+            <span class="thought-card-cue">CLICK TO OPEN</span>
+          </button>
+          <div class="thought-message" id="thought-message-remember" aria-hidden="true">
+            <p>Some moments stay with us, even when time moves forward. I still remember the little things that made those moments special.</p>
+          </div>
+        </article>
+
+        <article class="thought-card">
+          <button class="thought-card-toggle" type="button" aria-expanded="false" aria-controls="thought-message-understand">
+            <span class="thought-card-number" aria-hidden="true">II</span>
+            <span class="thought-card-title" role="heading" aria-level="2">I Understand</span>
+            <span class="thought-card-cue">CLICK TO OPEN</span>
+          </button>
+          <div class="thought-message" id="thought-message-understand" aria-hidden="true">
+            <p>I understand that things may not feel the same right now. I respect your feelings and the space you need.</p>
+          </div>
+        </article>
+
+        <article class="thought-card">
+          <button class="thought-card-toggle" type="button" aria-expanded="false" aria-controls="thought-message-no-pressure">
+            <span class="thought-card-number" aria-hidden="true">III</span>
+            <span class="thought-card-title" role="heading" aria-level="2">No Pressure</span>
+            <span class="thought-card-cue">CLICK TO OPEN</span>
+          </button>
+          <div class="thought-message" id="thought-message-no-pressure" aria-hidden="true">
+            <p>I don't expect anything from you. I simply wanted to express what was on my mind, honestly and sincerely.</p>
+          </div>
+        </article>
+      </div>
+
+      <footer class="chapter-two-footer">
+        <button class="chapter-continue" id="chapter-two-continue" type="button">
+          <span>CONTINUE</span>
+          <span aria-hidden="true">↗</span>
+        </button>
+      </footer>
+      <p class="sr-only" id="chapter-status" aria-live="polite"></p>
+    </section>
+
+    <section class="chapter-three" id="chapter-three" aria-labelledby="chapter-three-title" hidden>
+      <div class="chapter-three-light" aria-hidden="true"></div>
+      <div class="chapter-three-grain" aria-hidden="true"></div>
+
+      <header class="chapter-three-header">
+        <p class="chapter-kicker">A FEW HONEST THOUGHTS</p>
+        <h1 id="chapter-three-title" tabindex="-1">What I Want You to Know</h1>
+        <p class="chapter-subtitle">Not promises. Just a few honest thoughts.</p>
+        <span class="chapter-rule" aria-hidden="true"></span>
+      </header>
+
+      <ol class="truth-list" aria-label="What I want you to know">
+        <li class="truth-item">
+          <button class="truth-toggle" type="button" aria-expanded="false" aria-controls="truth-message-matter">
+            <span class="truth-number" aria-hidden="true">01</span>
+            <span class="truth-title" role="heading" aria-level="2">You Matter</span>
+            <span class="truth-cue">CLICK TO OPEN</span>
+          </button>
+          <div class="truth-reveal" id="truth-message-matter" aria-hidden="true">
+            <p>Your presence has meant something to me, and I don't want to pretend otherwise.</p>
+          </div>
+        </li>
+        <li class="truth-item">
+          <button class="truth-toggle" type="button" aria-expanded="false" aria-controls="truth-message-imperfect">
+            <span class="truth-number" aria-hidden="true">02</span>
+            <span class="truth-title" role="heading" aria-level="2">I Know Things Aren't Perfect</span>
+            <span class="truth-cue">CLICK TO OPEN</span>
+          </button>
+          <div class="truth-reveal" id="truth-message-imperfect" aria-hidden="true">
+            <p>I know things haven't always been easy. I recognize that words alone cannot change how someone feels.</p>
+          </div>
+        </li>
+        <li class="truth-item">
+          <button class="truth-toggle" type="button" aria-expanded="false" aria-controls="truth-message-better">
+            <span class="truth-number" aria-hidden="true">03</span>
+            <span class="truth-title" role="heading" aria-level="2">I Want to Do Better</span>
+            <span class="truth-cue">CLICK TO OPEN</span>
+          </button>
+          <div class="truth-reveal" id="truth-message-better" aria-hidden="true">
+            <p>I want to learn from my mistakes and let my actions speak more clearly than my promises.</p>
+          </div>
+        </li>
+      </ol>
+
+      <blockquote class="final-quote">
+        <p>Some things are better shown through actions than promised through words.</p>
+      </blockquote>
+
+      <footer class="chapter-three-footer">
+        <button class="chapter-continue" id="chapter-three-continue" type="button">
+          <span>CONTINUE</span>
+          <span aria-hidden="true">↗</span>
+        </button>
+      </footer>
+      <p class="sr-only" id="chapter-three-status" aria-live="polite"></p>
+    </section>
+
+    <section class="chapter-four" id="chapter-four" aria-labelledby="chapter-four-title" hidden>
+      <div class="chapter-four-light" aria-hidden="true"></div>
+      <div class="chapter-four-grain" aria-hidden="true"></div>
+
+      <article class="letter-sheet" aria-label="A letter for Kodes">
+        <header class="letter-header">
+          <h1 id="chapter-four-title" tabindex="-1">For Kodes, With Sincerity</h1>
+          <span class="letter-title-rule" aria-hidden="true"></span>
+        </header>
+
+        <div class="letter-body">
+          <p class="letter-salutation">Kodes,</p>
+          <div class="letter-paragraphs">
+            <p class="letter-paragraph">I wrote these words because I don't want distance to grow between us. Every day that passes without you feels like something is missing.</p>
+            <p class="letter-paragraph">I'm sorry for every time I upset you, and for every word I said that wasn't right. I don't want to win an argument; I want to make things right with you.</p>
+            <p class="letter-paragraph">You're not just someone in my life. You're my comfort and my happiness. I care about you more than you can imagine, and more than words could ever express.</p>
+          </div>
+        </div>
+
+        <footer class="letter-footer">
+          <span class="letter-flourish" aria-hidden="true"></span>
+          <button class="chapter-continue" id="chapter-four-continue" type="button">
+            <span>CONTINUE</span>
+            <span aria-hidden="true">↗</span>
+          </button>
+        </footer>
+      </article>
+    </section>
+
+    <section class="chapter-five" id="chapter-five" aria-labelledby="song-title" hidden>
+      <div class="chapter-five-light" aria-hidden="true"></div>
+      <div class="chapter-five-grain" aria-hidden="true"></div>
+
+      <div class="song-page">
+        <header class="song-header">
+          <p class="song-kicker">OUR SONG</p>
+          <h1 id="song-title" lang="ar" dir="rtl" tabindex="-1">يا حياة الروح</h1>
+          <p class="song-artist" lang="ar" dir="rtl">فضل شاكر</p>
+          <span class="song-rule" aria-hidden="true"></span>
+        </header>
+
+        <main class="song-main">
+          <div class="vinyl-stage" aria-hidden="true">
+            <div class="vinyl-disc" id="vinyl-disc">
+              <div class="vinyl-label">
+                <span>OUR<br />SONG</span>
+                <span class="vinyl-spindle"></span>
+              </div>
+            </div>
+            <span class="tonearm"><span class="tonearm-head"></span></span>
+          </div>
+
+          <div class="song-player-area">
+            <div class="youtube-frame" aria-label="Official YouTube music video player">
+              <div id="youtube-player">OFFICIAL VIDEO</div>
+            </div>
+            <button class="song-toggle" id="song-toggle" type="button" disabled>
+              <span class="song-toggle-symbol" id="song-toggle-symbol" aria-hidden="true"></span>
+              <span id="song-toggle-label">PLAY OUR SONG</span>
+            </button>
+            <p class="song-player-message" id="song-player-message" hidden></p>
+            <a
+              class="song-fallback-link"
+              id="song-fallback-link"
+              href="https://www.youtube.com/watch?v=kNIr14EyTaY"
+              target="_blank"
+              rel="noopener noreferrer"
+              hidden
+            >
+              Open the official song on YouTube
+            </a>
+            <p class="sr-only" id="song-status" aria-live="polite">The song player is loading.</p>
+          </div>
+        </main>
+
+        <footer class="song-footer">
+          <a class="back-to-beginning" href="./">Back to the beginning</a>
+          <button class="chapter-continue" id="chapter-five-continue" type="button">
+            <span>CONTINUE</span>
+            <span aria-hidden="true">↗</span>
+          </button>
+        </footer>
+      </div>
+    </section>
+
+    <section class="chapter-six" id="chapter-six" aria-labelledby="chapter-six-title" hidden>
+      <div class="chapter-six-light" aria-hidden="true"></div>
+      <div class="chapter-six-grain" aria-hidden="true"></div>
+
+      <header class="memory-header">
+        <p class="memory-kicker">A FEW MOMENTS, KEPT CLOSE</p>
+        <h1 id="chapter-six-title" tabindex="-1">Little Moments, Big Memories</h1>
+        <span class="memory-rule" aria-hidden="true"></span>
+      </header>
+
+      <div class="memory-gallery" aria-label="Photographs of meaningful moments">
+        <figure class="memory-figure memory-figure-heart">
+          <button class="memory-photo-button" type="button" aria-label="View larger photo: Our Little Heart">
+            <img src="assets/images/our-little-heart.png" alt="Two hands forming a heart shape" loading="eager" />
+            <span class="memory-view-hint" aria-hidden="true">VIEW PHOTO</span>
+          </button>
+          <figcaption class="memory-caption">
+            <span class="memory-index" aria-hidden="true">A MOMENT, TOGETHER</span>
+            <h2>Our Little Heart</h2>
+            <p>Two hands, one little heart. A small gesture, but a memory that means a lot.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="memory-figure memory-figure-favorite">
+          <button class="memory-photo-button" type="button" aria-label="View larger photo: My Favorite Picture">
+            <img src="assets/images/my-favorite-picture.png" alt="Kodes in a car, with the original text and hearts at the top of the photograph" loading="eager" />
+            <span class="memory-view-hint" aria-hidden="true">VIEW PHOTO</span>
+          </button>
+          <figcaption class="memory-caption">
+            <span class="memory-index" aria-hidden="true">A FAVORITE MEMORY</span>
+            <h2>My Favorite Picture</h2>
+            <p>There's something about this picture that always makes me smile. Maybe it's the moment, maybe it's the person in it.</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <footer class="memory-footer">
+        <button class="chapter-continue" id="chapter-six-continue" type="button">
+          <span>CONTINUE</span>
+          <span aria-hidden="true">↗</span>
+        </button>
+      </footer>
+    </section>
+
+    <dialog class="memory-lightbox" id="memory-lightbox" aria-label="Expanded photograph">
+      <button class="memory-lightbox-close" id="memory-lightbox-close" type="button" aria-label="Close expanded photograph">×</button>
+      <img id="memory-lightbox-image" alt="" />
+    </dialog>
+
+    <section class="chapter-seven" id="chapter-seven" aria-labelledby="chapter-seven-title" hidden>
+      <div class="chapter-seven-light" aria-hidden="true"></div>
+      <div class="chapter-seven-grain" aria-hidden="true"></div>
+
+      <div class="surprise-page">
+        <header class="surprise-header">
+          <p class="surprise-kicker">A FINAL LITTLE MOMENT</p>
+          <h1 id="chapter-seven-title" tabindex="-1">The Little Surprise</h1>
+          <span class="surprise-rule" aria-hidden="true"></span>
+        </header>
+
+        <div class="surprise-prelude" id="surprise-prelude">
+          <p class="surprise-intro">I have one little surprise for you...</p>
+          <button class="golden-heart-button" id="golden-heart-button" type="button" aria-label="Click to discover the surprise" aria-expanded="false" aria-controls="surprise-reveal">
+            <span class="golden-heart" aria-hidden="true">♥</span>
+          </button>
+          <p class="surprise-prompt">CLICK TO DISCOVER</p>
+        </div>
+
+        <figure class="surprise-reveal" id="surprise-reveal" hidden>
+          <div class="surprise-photo-frame">
+            <img src="assets/images/the-little-surprise.png" alt="Kodes in a black-and-white portrait" />
+          </div>
+          <figcaption>There you are, my favorite memory. <span aria-hidden="true">❤️</span></figcaption>
+        </figure>
+        <footer class="surprise-footer" id="surprise-footer" hidden>
+          <button class="chapter-continue" id="chapter-seven-continue" type="button">
+            <span>CONTINUE</span>
+            <span aria-hidden="true">↗</span>
+          </button>
+        </footer>
+        <p class="sr-only" id="surprise-status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="chapter-eight" id="chapter-eight" aria-labelledby="chapter-eight-title" hidden>
+      <div class="chapter-eight-light" aria-hidden="true"></div>
+      <div class="chapter-eight-grain" aria-hidden="true"></div>
+
+      <article class="letter-sheet final-letter-sheet" aria-label="One last letter for Kodes">
+        <header class="letter-header">
+          <h1 id="chapter-eight-title" tabindex="-1">One Last Thing...</h1>
+          <span class="letter-title-rule" aria-hidden="true"></span>
+        </header>
+
+        <div class="letter-body">
+          <p class="letter-salutation">Kodes,</p>
+          <div class="letter-paragraphs">
+            <p class="letter-paragraph">I want you to know that I truly love you. You're the person I wish to share my days, my dreams, and my future with.</p>
+            <p class="letter-paragraph">I dream of a day when we can hold each other's hands, face life's challenges together, and build a beautiful life side by side.</p>
+            <p class="letter-paragraph">I imagine a future where I can call you my wife, where we can laugh together, support each other, and find comfort in knowing we have each other.</p>
+            <p class="letter-paragraph">I don't expect everything to be perfect. I just hope we can keep choosing kindness, understanding, and each other, one day at a time.</p>
+            <p class="letter-paragraph final-letter-emphasis"><strong>You are the person I hope to build my forever with.</strong> <span aria-hidden="true">❤️</span></p>
+          </div>
+        </div>
+
+        <footer class="letter-footer">
+          <span class="letter-flourish" aria-hidden="true"></span>
+        </footer>
+      </article>
+    </section>
+  </body>
+</html>
